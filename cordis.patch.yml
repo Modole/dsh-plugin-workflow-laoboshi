@@ -1,0 +1,7 @@
+- insert:
+    - id: laobos-workflow
+      name: '@laobos/dsh-workflow'
+      config:
+        databasePath: !!js dshHomePath('data/laobos-workflow.db')
+        planPreset: read-only
+        fallbackPreset: workspace-write
